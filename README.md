@@ -41,3 +41,7 @@ First, how did it feel in the hand: the sword on foot, the lance and the charge 
 ![The duel with Xerxes](Docs/4_boss_duel.jpg)
 
 ![Victory](Docs/5_victory.jpg)
+
+## Licence
+
+Free to download and play for personal playtesting. The terms are in [LICENSE.txt](LICENSE.txt).
